@@ -67,7 +67,7 @@ app/src/main/java/com/sidequest/app/
         └── Theme.kt
 ```
 
-## 本次相对 ChatGPT 原始 ZIP 的完善
+## 本次补充与完善
 
 - 补齐 Gradle Wrapper 启动脚本和 wrapper JAR，并加入 Gradle 8.13 发行包 SHA-256 校验。
 - 待办清单增加“编辑”能力：可修改事项名称、分类、地点、时间，导入生成的“待确认事项”也能通过编辑确认；修改结果会同步到首页计数、路线与自证页面。
